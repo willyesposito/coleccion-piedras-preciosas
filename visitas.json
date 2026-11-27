@@ -1,0 +1,74 @@
+[
+  {
+    "id": "jujuy",
+    "provincia": "Jujuy",
+    "nombre": "Museo de Mineralogía y Paleontología de la UNJu",
+    "ciudad": "San Salvador de Jujuy",
+    "tipo": "Colección universitaria",
+    "coleccion": "Para descubrir los minerales de Jujuy junto con fósiles y comparar qué conserva cada tipo de muestra.",
+    "visita": "Av. Bolivia 1661, barrio Huaico. La guía municipal publica los horarios.",
+    "url": "https://turismo.sansalvadordejujuy.gob.ar/arte-y-cultura-museos-en-la-ciudad/",
+    "lon": -65.3,
+    "lat": -24.19
+  },
+  {
+    "id": "catamarca",
+    "provincia": "Catamarca",
+    "nombre": "Refugio del Minero",
+    "ciudad": "Distrito Capillitas, Andalgalá",
+    "tipo": "Museo y circuito de montaña",
+    "coleccion": "Un museo mineralógico cerca del yacimiento de rodocrosita. Permite relacionar las bandas de las piedras con el paisaje de donde provienen.",
+    "visita": "Mina Santa Rita, a unos 66 km de Andalgalá. Coordiná acceso y recorrido con el prestador desde Turismo Andalgalá.",
+    "url": "https://turismoandalgala.ar/experiencias/refugio-del-minero-hosteria-tematica/",
+    "lon": -66.39,
+    "lat": -27.34
+  },
+  {
+    "id": "wanda",
+    "provincia": "Misiones",
+    "nombre": "Compañía Minera Wanda",
+    "ciudad": "Puerto Wanda",
+    "tipo": "Yacimiento visitable",
+    "coleccion": "Una salida complementaria a los museos: el recorrido guiado atraviesa el yacimiento y continúa por el salón comercial. El museo adicional es de paleontología.",
+    "visita": "Boleslao Jejer s/n. Turismo de Misiones publica la modalidad de ingreso.",
+    "url": "https://misiones.tur.ar/compania-minera-wanda/",
+    "lon": -54.59,
+    "lat": -25.97
+  },
+  {
+    "id": "cordoba",
+    "provincia": "Córdoba",
+    "nombre": "Museo de Mineralogía y Geología Dr. Alfred W. Stelzner",
+    "ciudad": "Córdoba capital",
+    "tipo": "Colección universitaria",
+    "coleccion": "La UNC conserva más de 3.600 minerales, además de gemas, meteoritos y minerales fluorescentes. Estos últimos pueden emitir luz visible mientras reciben una iluminación especial.",
+    "visita": "Centro de Córdoba. La Facultad informa Av. Vélez Sarsfield 249 y ofrece turnos para visitas guiadas.",
+    "url": "https://fcefyn.unc.edu.ar/facultad/general/museos-fcefyn/museo-de-mineralogia-y-geologia/",
+    "lon": -64.19,
+    "lat": -31.42
+  },
+  {
+    "id": "plata",
+    "provincia": "Buenos Aires",
+    "nombre": "Museo de La Plata",
+    "ciudad": "La Plata",
+    "tipo": "Museo de ciencias naturales",
+    "coleccion": "En la vitrina de mineralogía podés comparar ejemplares y explorar la actividad con código QR que propone el museo.",
+    "visita": "Paseo del Bosque. Consultá disponibilidad en la boletería del museo.",
+    "url": "https://www.museo.fcnym.unlp.edu.ar/home/encontra-los-puntos-museo-pm-en-las-salas-y-escanea-los-qr-385",
+    "lon": -57.94,
+    "lat": -34.91
+  },
+  {
+    "id": "bolson",
+    "provincia": "Río Negro",
+    "nombre": "Geomuseo Eduardo Lucio",
+    "ciudad": "El Bolsón",
+    "tipo": "Colección patagónica",
+    "coleccion": "La colección Lucio-Giraudo, antes en Mallín Ahogado, reúne rocas, minerales y arte geológico. Buscá la Piedra de Malvinas.",
+    "visita": "Juez Fernández 430. El museo pide consultar días y horarios y ofrece contacto para coordinar visitas.",
+    "url": "https://www.coopetel.org/geomuseo/",
+    "lon": -71.53,
+    "lat": -41.97
+  }
+]

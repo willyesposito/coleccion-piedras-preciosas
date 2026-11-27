@@ -1,0 +1,101 @@
+[
+  {
+    "id": "mineral",
+    "titulo": "¿Qué hace que algo sea un mineral?",
+    "tema": "Minerales y rocas",
+    "texto": "Un cristal guarda un orden invisible. Sus átomos se repiten siguiendo un patrón. En un mineral, ese orden y su composición permiten reconocer una especie. Una roca puede reunir varios minerales: si distinguís granitos de colores dentro de una sola piedra, quizá estés mirando materiales distintos que quedaron juntos.",
+    "explorar": "En la próxima pieza, seguí el borde de un grano. ¿Dónde empieza el de al lado?",
+    "fuente": "USGS · Rocas y minerales",
+    "url": "https://www.usgs.gov/news/science-snippet/earthword-rock-vs-mineral"
+  },
+  {
+    "id": "geoda",
+    "titulo": "Un jardín dentro de la roca",
+    "tema": "Amatista",
+    "texto": "Una geoda es una cavidad tapizada de minerales. En ciertas lavas, una burbuja deja un hueco al enfriarse la roca. Más tarde, fluidos con sílice pueden alimentar cristales de cuarzo que crecen desde las paredes hacia el espacio libre. La amatista es la variedad violeta del cuarzo. Una drusa es un conjunto de cristales sobre una superficie: ese nombre describe la textura aun cuando no sepamos de qué cavidad salió.",
+    "explorar": "Seguí con la vista las puntas. ¿Hacia dónde tuvieron espacio para crecer?",
+    "fuente": "GIA · Gemas de rocas magmáticas",
+    "url": "https://my.gia.edu/gems-gemology/winter-2022-colored-stones-unearthed"
+  },
+  {
+    "id": "escarabajo",
+    "titulo": "Un escarabajo de 16 milímetros",
+    "tema": "Historia documentada · Egipto",
+    "texto": "En Lisht, Egipto, apareció un escarabajo tallado en amatista. Mide apenas 1,6 cm de largo. El Metropolitan Museum of Art lo atribuye probablemente al período entre 1981 y 1802 a. C. Alguien logró dar forma de animal a un trocito de cuarzo que cabría sobre la punta de un dedo.",
+    "explorar": "La ficha del museo permite ampliar varias vistas. Buscá el surco que divide las alas.",
+    "fuente": "The Met · Objeto 22.1.242",
+    "url": "https://www.metmuseum.org/art/collection/search/545049"
+  },
+  {
+    "id": "dioniso",
+    "titulo": "El violeta de Dioniso",
+    "tema": "Tradición griega · Amatista",
+    "texto": "En la tradición griega, el color de la amatista recordaba al vino y se vinculaba con Dioniso. También se creía que llevarla protegía de la embriaguez. Esa creencia cuenta cómo se interpretaba el color en aquella cultura. La mineralogía estudia otra pregunta: por qué el cuarzo deja pasar precisamente esa luz violeta.",
+    "explorar": "¿Qué nombre le habrías dado vos, antes de conocer esa historia?",
+    "fuente": "GIA · Historia de la amatista",
+    "url": "https://www.gia.edu/UK-EN/amethyst-history-lore"
+  },
+  {
+    "id": "rosa",
+    "titulo": "El rosa que parece una nube",
+    "tema": "Cuarzo rosa",
+    "texto": "El cuarzo rosa suele presentarse en masas translúcidas. Translúcido quiere decir que pasa luz, pero los contornos del otro lado se ven borrosos. En muchos ejemplares, fibras microscópicas alojadas dentro de la piedra intervienen en el color. Una superficie pulida puede brillar mucho y el interior seguir pareciendo una nube.",
+    "explorar": "En una foto, distinguí el reflejo de la superficie del color que viene de adentro.",
+    "fuente": "GIA · Cuarzo rosa",
+    "url": "https://my.gia.edu/rose-quartz-description"
+  },
+  {
+    "id": "rodocrosita",
+    "titulo": "Una flor que creció bajo tierra",
+    "tema": "Rodocrosita · Catamarca",
+    "texto": "Capillitas es conocida por sus estalactitas de rodocrosita. Un corte puede revelar cómo fue creciendo el mineral. Dos piezas estudiadas por GIA tenían un dibujo excepcional: sectores que recordaban los pétalos de una flor. En una de ellas, el autor interpretó el patrón como el encuentro de tres cristales.",
+    "explorar": "Abrí la figura 1 del estudio y buscá dónde se juntan los pétalos.",
+    "fuente": "GIA · Rodocrosita de Capillitas",
+    "url": "https://www.gia.edu/gems-gemology/fall-2016-gemnews-trapiche-rhodochrosite"
+  },
+  {
+    "id": "yeso",
+    "titulo": "¿Una ventana o un manojo de hilos?",
+    "tema": "Yeso · Selenita",
+    "texto": "El yeso puede formar placas transparentes o agregados de fibras casi paralelas que parecen seda. El nombre selenita se usó históricamente para la variedad transparente. Al yeso fibroso se lo conoce también como espato satinado. Reconocer la forma que adoptó el mineral ayuda a describirlo mejor que decir solamente «piedra blanca».",
+    "explorar": "Buscá si hay líneas paralelas o caras anchas y planas.",
+    "fuente": "Mindat · Selenita",
+    "url": "https://www.mindat.org/min-5527.html"
+  },
+  {
+    "id": "corindon",
+    "titulo": "Dos nombres para un mismo mineral",
+    "tema": "Rubí y zafiro",
+    "texto": "El mineral se llama corindón. Cuando trazas de cromo le dan un rojo característico, la gema recibe el nombre de rubí. Otras variedades de corindón se llaman zafiros, incluso algunas que no son azules. Una cantidad diminuta de otro elemento puede cambiar qué parte de la luz llega a nuestros ojos.",
+    "explorar": "Si alguien te muestra una gema azul, ¿qué pista te gustaría tener además del color?",
+    "fuente": "GIA · Corindón y rubí",
+    "url": "https://www.gia.edu/ruby-description"
+  },
+  {
+    "id": "opalo",
+    "titulo": "Un arcoíris que cambia de lugar",
+    "tema": "Ópalo",
+    "texto": "En el ópalo precioso, diminutas esferas de sílice pueden quedar ordenadas. Cuando la luz encuentra ese patrón, ciertas longitudes de onda se refuerzan según el ángulo. Por eso los destellos pueden cambiar de color al mover la pieza. Este fenómeno se llama juego de colores.",
+    "explorar": "Historia literaria: en 1829 la novela Anne of Geierstein ayudó a difundir la fama de que el ópalo traía mala suerte. Esa reputación tiene una historia que se puede rastrear.",
+    "fuente": "GIA · Ópalo",
+    "url": "https://www.gia.edu/opal"
+  },
+  {
+    "id": "inclusiones",
+    "titulo": "Un paisaje atrapado",
+    "tema": "Inclusiones",
+    "texto": "Un cristal puede encerrar otro cristal o una pequeña porción de fluido mientras crece. A eso se le llama inclusión. Los gemólogos estudian su forma y sus asociaciones con microscopio para reconstruir ambientes de formación. Una línea oscura en una foto también podría ser una grieta o un reflejo.",
+    "explorar": "Buscá si la marca continúa por la superficie o parece quedar debajo.",
+    "fuente": "GIA · Inclusiones en gemas",
+    "url": "https://www.gia.edu/gems-gemology/summer-2022-colored-stones-unearthed"
+  },
+  {
+    "id": "tratamientos",
+    "titulo": "Un color con historia humana",
+    "tema": "Ágata y cuarzo tratado",
+    "texto": "En el ágata, cristales de cuarzo diminutos pueden organizarse en bandas. Los artesanos también aprendieron a modificar el aspecto del cuarzo: los textos antiguos ya describían técnicas para teñirlo. En una foto se pueden registrar el color y las bandas; establecer si hubo tratamiento requiere más evidencia.",
+    "explorar": "Si el color se concentra en una grieta, anotá esa observación y dejá abierta la explicación.",
+    "fuente": "GIA · Historia de los tratamientos",
+    "url": "https://www.gia.edu/gems-gemology/spring-1984-gem-treatment-nassau"
+  }
+]

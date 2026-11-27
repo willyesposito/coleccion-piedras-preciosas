@@ -1,0 +1,27 @@
+{
+  "id": "drusa-amatista",
+  "nombre": "",
+  "identificacion": "Drusa de amatista",
+  "confianza": 9,
+  "tipo": "Cuarzo · conjunto de cristales",
+  "fechaObservacion": "2026-10-17",
+  "fechaIncorporacion": "2026-11-27",
+  "foto": "piezas/drusa-amatista/foto.jpg",
+  "alt": "Superficie de cristales pequeños de amatista",
+  "pistas": "En la observación del 17 de octubre se distinguían muchas puntas pequeñas de color lila y violeta. Varias caras reflejaban la luz como el vidrio. Los cristales descansaban sobre una base con zonas blanquecinas y oscuras.",
+  "limite": "La forma y el color apoyan la identificación. La procedencia y los posibles tratamientos quedan abiertos.",
+  "pregunta": "¿Encontrás dos puntas que apunten en direcciones distintas?",
+  "historial": [
+    "17/10/2026 · Identificación visual probable, 9/10."
+  ],
+  "pista": {
+    "x": 49.3,
+    "y": 28.7,
+    "texto": "En el círculo se ve una cara plana que devuelve un reflejo claro entre los cristales violetas."
+  },
+  "lecturas": [
+    "geoda",
+    "escarabajo",
+    "dioniso"
+  ]
+}
