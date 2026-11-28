@@ -1,0 +1,23 @@
+{
+  "id": "amatista-cuarzo",
+  "titulo": "Amatista y cuarzo blanco",
+  "identificacion": "Posible amatista con cuarzo blanco",
+  "confianza": 8,
+  "resumen": "Una zona violeta asoma junto a otra blanquecina. Las tres caras dejan ver dónde se encuentran los dos colores.",
+  "fotos": [
+    "piezas/amatista-cuarzo/vista-1.jpg",
+    "piezas/amatista-cuarzo/vista-2.jpg",
+    "piezas/amatista-cuarzo/vista-3.jpg"
+  ],
+  "foto": "piezas/amatista-cuarzo/vista-1.jpg",
+  "alt": "Pieza de la colección: Amatista y cuarzo blanco",
+  "fechaObservacion": "2026-10-17",
+  "referencia": {
+    "autor": "DanBalance",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Amethyst_on_Quartz.JPG",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3AAmethyst_on_Quartz.JPG",
+    "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titulo": "Amatista sobre cuarzo",
+    "foto": "piezas/amatista-cuarzo/referencia.jpg"
+  }
+}

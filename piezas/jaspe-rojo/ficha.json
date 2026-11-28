@@ -1,0 +1,23 @@
+{
+  "id": "jaspe-rojo",
+  "titulo": "Jaspe rojo",
+  "identificacion": "Jaspe rojo",
+  "confianza": 8,
+  "resumen": "La superficie pulida deja ver un rojo oscuro. Mirá cómo cambia el brillo al girar la pieza.",
+  "fotos": [
+    "piezas/jaspe-rojo/vista-1.jpg",
+    "piezas/jaspe-rojo/vista-2.jpg",
+    "piezas/jaspe-rojo/vista-3.jpg"
+  ],
+  "foto": "piezas/jaspe-rojo/vista-1.jpg",
+  "alt": "Pieza de la colección: Jaspe rojo",
+  "fechaObservacion": "2026-09-14",
+  "referencia": {
+    "autor": "Arenamontanus",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Red_jasper_with_cut_edge.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3ARed_jasper_with_cut_edge.jpg",
+    "licencia": "https://creativecommons.org/licenses/by/2.0",
+    "titulo": "Jaspe rojo con un borde cortado",
+    "foto": "piezas/jaspe-rojo/referencia.jpg"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "cuarzo-turmalinado",
+  "titulo": "Cuarzo con agujas negras",
+  "identificacion": "Cuarzo turmalinado",
+  "confianza": 9,
+  "resumen": "Dentro de la parte clara se distinguen líneas oscuras. Podrían ser cristales de turmalina que quedaron encerrados en el cuarzo.",
+  "fotos": [
+    "piezas/cuarzo-turmalinado/vista-1.jpg",
+    "piezas/cuarzo-turmalinado/vista-2.jpg",
+    "piezas/cuarzo-turmalinado/vista-3.jpg"
+  ],
+  "foto": "piezas/cuarzo-turmalinado/vista-1.jpg",
+  "alt": "Pieza de la colección: Cuarzo con agujas negras",
+  "fechaObservacion": "2026-09-23",
+  "referencia": {
+    "autor": "James St. John",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Tourmalinated_quartz_1.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3ATourmalinated_quartz_1.jpg",
+    "licencia": "https://creativecommons.org/licenses/by/2.0",
+    "titulo": "Cuarzo con inclusiones de turmalina",
+    "foto": "piezas/cuarzo-turmalinado/referencia.jpg"
+  }
+}

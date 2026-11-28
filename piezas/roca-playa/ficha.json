@@ -1,0 +1,23 @@
+{
+  "id": "roca-playa",
+  "titulo": "Piedra oscura de playa",
+  "identificacion": "Posible basalto porfírico",
+  "confianza": 7,
+  "resumen": "Sobre el fondo oscuro aparecen puntitos claros. Podrían ser cristales de una roca volcánica; la andesita también es una posibilidad.",
+  "fotos": [
+    "piezas/roca-playa/vista-1.jpg",
+    "piezas/roca-playa/vista-2.jpg",
+    "piezas/roca-playa/vista-3.jpg"
+  ],
+  "foto": "piezas/roca-playa/vista-1.jpg",
+  "alt": "Pieza de la colección: Piedra oscura de playa",
+  "fechaObservacion": "2026-10-17",
+  "referencia": {
+    "autor": "Rosser1954",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Vesicular_porphyritic_olivine_basalt_sample.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3AVesicular_porphyritic_olivine_basalt_sample.jpg",
+    "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+    "titulo": "Basalto porfírico con cavidades",
+    "foto": "piezas/roca-playa/referencia.jpg"
+  }
+}

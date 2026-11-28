@@ -1,0 +1,23 @@
+{
+  "id": "cuarzo-rosa",
+  "titulo": "Cuarzo rosa en bruto",
+  "identificacion": "Posible cuarzo rosa",
+  "confianza": 7,
+  "resumen": "La superficie rugosa mezcla rosa suave y blanco. La calcita y el feldespato rosados pueden tener un aspecto parecido.",
+  "fotos": [
+    "piezas/cuarzo-rosa/vista-1.jpg",
+    "piezas/cuarzo-rosa/vista-2.jpg",
+    "piezas/cuarzo-rosa/vista-3.jpg"
+  ],
+  "foto": "piezas/cuarzo-rosa/vista-1.jpg",
+  "alt": "Pieza de la colección: Cuarzo rosa en bruto",
+  "fechaObservacion": "2026-10-17",
+  "referencia": {
+    "autor": "Maatpublishing",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Raw_rose_quartz.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3ARaw_rose_quartz.jpg",
+    "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titulo": "Cuarzo rosa en bruto",
+    "foto": "piezas/cuarzo-rosa/referencia.jpg"
+  }
+}

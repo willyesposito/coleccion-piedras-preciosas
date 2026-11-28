@@ -1,0 +1,23 @@
+{
+  "id": "piedra-blanca",
+  "titulo": "Piedra blanca en capas",
+  "identificacion": "Posible selenita (yeso) o calcita blanca",
+  "confianza": 7,
+  "resumen": "Se ven caras planas y zonas blancas que dejan pasar algo de luz. Las mismas fotos dieron lugar a dos hipótesis: selenita y calcita.",
+  "fotos": [
+    "piezas/piedra-blanca/vista-1.jpg",
+    "piezas/piedra-blanca/vista-2.jpg",
+    "piezas/piedra-blanca/vista-3.jpg"
+  ],
+  "foto": "piezas/piedra-blanca/vista-1.jpg",
+  "alt": "Pieza de la colección: Piedra blanca en capas",
+  "fechaObservacion": "2026-10-17",
+  "referencia": {
+    "autor": "Géry PARENT",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gypsum_var._selenite.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3AGypsum_var._selenite.jpg",
+    "licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "titulo": "Yeso, variedad selenita; una de las hipótesis",
+    "foto": "piezas/piedra-blanca/referencia.jpg"
+  }
+}

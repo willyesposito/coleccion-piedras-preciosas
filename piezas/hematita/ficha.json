@@ -1,0 +1,23 @@
+{
+  "id": "hematita",
+  "titulo": "Hematita pulida",
+  "identificacion": "Hematita; también podría ser hematina artificial",
+  "confianza": 9,
+  "resumen": "Aunque la pieza es oscura, la superficie devuelve reflejos muy claros. Ese brillo metálico fue la primera pista.",
+  "fotos": [
+    "piezas/hematita/vista-1.jpg",
+    "piezas/hematita/vista-2.jpg",
+    "piezas/hematita/vista-3.jpg"
+  ],
+  "foto": "piezas/hematita/vista-1.jpg",
+  "alt": "Pieza de la colección: Hematita pulida",
+  "fechaObservacion": "2026-09-14",
+  "referencia": {
+    "autor": "The High Fin Sperm Whale",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Hematite_crystals.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3AHematite_crystals.jpg",
+    "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+    "titulo": "Cristales de hematita sin pulir",
+    "foto": "piezas/hematita/referencia.jpg"
+  }
+}

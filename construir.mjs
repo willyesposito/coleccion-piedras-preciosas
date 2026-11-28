@@ -17,9 +17,16 @@ function imagen(p) {
 function entrada(p) {
   return '<a class="entrada" href="#pieza-'+esc(p.id)+'">'+imagen(p)+'<span>'+titulo(p)+'</span></a>';
 }
+function galeria(p) {
+  const fotos=p.fotos?.length ? p.fotos : [p.foto].filter(Boolean);
+  const vistas=fotos.map((url,i)=>'<button type="button" class="vista" aria-pressed="'+(i===0)+'" aria-label="Ver toma '+(i+1)+'"><img loading="lazy" src="'+esc(url)+'" alt=""><span>'+(i+1)+'</span></button>').join('');
+  const ref=p.referencia;
+  return '<div class="galeria"><figure><img class="principal" src="'+esc(fotos[0]||'')+'" alt="'+esc(p.alt)+'"><figcaption>Fotos de la colección</figcaption></figure><div class="vistas">'+vistas+'</div>'+
+    (ref?'<details class="referencia"><summary>Comparar con otro ejemplar</summary><figure><img loading="lazy" src="'+esc(ref.foto)+'" alt="'+esc(ref.titulo)+'"><figcaption>'+esc(ref.titulo)+'</figcaption></figure><small>'+link(ref.fuente,ref.autor)+' · '+link(ref.licencia,ref.licencia.includes("publicdomain")?"CC0":ref.licencia.split("/").slice(-2).join(" ").toUpperCase().replace("BY","CC BY"))+' · Foto adaptada de tamaño</small></details>':'')+'</div>';
+}
 function ficha(p) {
   const id=esc(p.id);
-  return '<article class="pagina" id="pieza-'+id+'"><a href="#indice">‹ Volver al índice</a><div class="pliego"><figure>'+imagen(p)+'</figure><section><h2>'+titulo(p)+'</h2><p>'+esc(p.resumen || p.pistas)+'</p><small>Identificación probable · '+esc(p.identificacion)+' · '+esc(p.confianza)+'/10</small><div class="escritura"><label for="nota-'+id+'">Yo la llamaría…</label><textarea id="nota-'+id+'" data-nota="'+id+'" rows="2" aria-describedby="estado-'+id+'"></textarea><small id="estado-'+id+'" role="status">Tu texto se guarda en este navegador.</small></div></section></div></article>';
+  return '<article class="pagina" id="pieza-'+id+'"><a href="#indice">‹ Volver al índice</a><div class="pliego">'+galeria(p)+'<section><h2>'+titulo(p)+'</h2><p>'+esc(p.resumen || p.pistas)+'</p><small>Identificación probable · '+esc(p.identificacion)+' · '+esc(p.confianza)+'/10</small><div class="escritura"><label for="nota-'+id+'">Yo la llamaría…</label><textarea id="nota-'+id+'" data-nota="'+id+'" rows="2" aria-describedby="estado-'+id+'"></textarea><small id="estado-'+id+'" role="status">Tu texto se guarda en este navegador.</small></div></section></div></article>';
 }
 function lectura(n) {
   return '<details id="lectura-'+esc(n.id)+'"><summary><small>'+esc(n.tema)+'</small>'+esc(n.titulo)+'</summary><p>'+esc(n.texto)+'</p><p>'+esc(n.explorar)+'</p><p class="source">'+link(n.url,n.fuente)+'</p></details>';
@@ -42,3 +49,4 @@ let html=leer('plantilla.html');
 const bloques={INDICE:piezas.map(entrada).join('\n'),PIEZAS:piezas.map(ficha).join('\n'),NOTES:notas.map(lectura).join('\n'),VISITS:lugares.map(visita).join('\n'),MAP:mapa()};
 for (const [marca,contenido] of Object.entries(bloques)) html=html.replace('__'+marca+'__',()=>contenido);
 fs.writeFileSync('index.html',html);
+

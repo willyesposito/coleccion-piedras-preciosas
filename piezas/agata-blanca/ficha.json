@@ -1,0 +1,21 @@
+{
+  "id": "agata-blanca",
+  "titulo": "Piedra blanca translúcida",
+  "identificacion": "Ágata o calcedonia blanca",
+  "confianza": 6,
+  "resumen": "La pieza es curva y clara. La foto sola deja abierta su identificación; el cuarzo lechoso también se consideró.",
+  "fotos": [
+    "piezas/agata-blanca/vista-1.jpg"
+  ],
+  "foto": "piezas/agata-blanca/vista-1.jpg",
+  "alt": "Pieza de la colección: Piedra blanca translúcida",
+  "fechaObservacion": "2026-09-14",
+  "referencia": {
+    "autor": "Hannes Grobe",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Agate1_hg.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3AAgate1_hg.jpg",
+    "licencia": "https://creativecommons.org/licenses/by-sa/2.5",
+    "titulo": "Ágata con bandas",
+    "foto": "piezas/agata-blanca/referencia.jpg"
+  }
+}

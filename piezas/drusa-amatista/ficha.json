@@ -7,7 +7,7 @@
   "fechaObservacion": "2026-10-17",
   "fechaIncorporacion": "2026-11-27",
   "foto": "piezas/drusa-amatista/foto.jpg",
-  "alt": "Superficie de cristales pequeños de amatista",
+  "alt": "Pieza de la colección: Amatista",
   "pistas": "En la observación del 17 de octubre se distinguían muchas puntas pequeñas de color lila y violeta. Varias caras reflejaban la luz como el vidrio. Los cristales descansaban sobre una base con zonas blanquecinas y oscuras.",
   "limite": "La forma y el color apoyan la identificación. La procedencia y los posibles tratamientos quedan abiertos.",
   "pregunta": "¿Encontrás dos puntas que apunten en direcciones distintas?",
@@ -25,5 +25,18 @@
     "dioniso"
   ],
   "titulo": "Amatista",
-  "resumen": "La amatista es la variedad violeta del cuarzo. En esta pieza crecieron muchos cristales juntos. Mirá las puntas: algunas caras devuelven la luz como un espejo."
+  "resumen": "La amatista es la variedad violeta del cuarzo. En esta pieza crecieron muchos cristales juntos. Algunas caras devuelven la luz como un espejo.",
+  "fotos": [
+    "piezas/drusa-amatista/vista-1.jpg",
+    "piezas/drusa-amatista/vista-2.jpg",
+    "piezas/drusa-amatista/vista-3.jpg"
+  ],
+  "referencia": {
+    "autor": "Mauro Cateb",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Amethyst_crystals_from_Brazil.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File%3AAmethyst_crystals_from_Brazil.jpg",
+    "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "titulo": "Grupo de cristales de amatista",
+    "foto": "piezas/drusa-amatista/referencia.jpg"
+  }
 }

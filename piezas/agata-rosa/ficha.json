@@ -1,0 +1,24 @@
+{
+  "id": "agata-rosa",
+  "titulo": "Ágata fucsia",
+  "identificacion": "Ágata o calcedonia, posiblemente teñida",
+  "confianza": 8,
+  "resumen": "El rosa intenso se concentra en algunas zonas. El teñido es una posibilidad que surgió al observar las fotos.",
+  "fotos": [
+    "piezas/agata-rosa/vista-1.jpg",
+    "piezas/agata-rosa/vista-2.jpg",
+    "piezas/agata-rosa/vista-3.jpg",
+    "piezas/agata-rosa/vista-4.jpg"
+  ],
+  "foto": "piezas/agata-rosa/vista-1.jpg",
+  "alt": "Pieza de la colección: Ágata fucsia",
+  "fechaObservacion": "2026-09-14",
+  "referencia": {
+    "autor": "Stephanie Clifford",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Agate_Geode_-_Dyed_%282932216833%29.jpg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Agate_Geode_-_Dyed_%282932216833%29.jpg",
+    "licencia": "https://creativecommons.org/licenses/by/2.0",
+    "titulo": "Geoda de ágata teñida",
+    "foto": "piezas/agata-rosa/referencia.jpg"
+  }
+}
